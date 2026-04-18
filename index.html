@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="./Assets/css/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Comme:wght@100..900&display=swap" rel="stylesheet">
+ 
+</head>
+<body class>
+   <div class="bg-[#1796A5]">
+        <h5 class="p-2 text-center">SUMMER SALE IS BACK! GET UPTO 40% DISCOUNT ON HEADPHONES!</h5>
+
+   </div>
+
+   <!--Nav bar section-->
+   <!-- <div class="flex flex-col md:flex-row md:justify-around my-5">
+    <div>
+    <img src="./Assets/images/logo.png" alt="company logo">
+    </div>
+   <div> 
+<nav class="flex md:flex-row space-x-10">
+    <ul>
+        <li><a href="#">CATEGORIES</a></li>
+        <li><a href="#">ABOUT US</a></li>
+
+    </ul>
+</nav>
+</div>
+    <div class="form">
+        <input type="text" placeholder="Search" class="form-control form-input">
+        <i class="bi bi-search"></i>
+        
+
+    </div>
+    
+<i class="bi bi-cart"></i>
+   <i class="bi bi-person"></i>
+    
+</div>
+
+   </div> -->
+   <nav class="bg-white shadow-sm p-2">
+<div class="container mx-auto  flex gap-70 items-center">
+<a href="index.html" class="text-xl font-bold text-indigo-600"><img src="./Assets/images/logo.png"></a>
+<div class="hidden md:flex gap-8">
+<a href="categories.html" class="text-xl font-bold hover:text-[#1796A5] hover:underline">CATEGORIES</a>
+<a href="aboutus.html" class="text-xl font-bold hover:text-[#1796A5] hover:underline">ABOUT US</a>
+</div>
+<button class="md:hidden">☰</button>
+
+<div class="form flex gap-8 relative">
+    <input type="text" placeholder="Search" class="w-48 h-7 form-control form-input border border-1 border-[#1796A5] rounded-full">
+    <i class="bi bi-search absolute top-0 right-29"></i>
+    
+     <a href="cart.html"> <i class="bi bi-cart big"></i></a>
+    <i class="bi bi-person big"></i>
+</div>
+    </div>
+
+</nav>
+
+   <!--Hero Section-->
+   <div class="hero h-120">
+        <div class="my-10 ml-5 p-4 md:p-10 md:w-1/2 md:ml-3 lg:w-1/3 lg:ml-20">
+            <h3 CLASS=" text-2xl md:text-3xl">45% Discount</h3>
+            <h1 class="my-7 text-3xl leading-9 md:text-5xl font-bold md:leading-12">Boat Rockerz 510 Wireless Headphones </h1>
+            <h3 CLASS="text-2xl md:text-3xl mb-7">From Rs 750</h3>
+            <button class="btncolor text-2xl md:text-3xl text-black font-medium border border-gray-300 bg-white-100 px-4 py-2">SHOP NOW</button>
+            
+
+        </div>
+    </div>
+
+    <div class="container mx-auto my-12  flex flex-col md:flex-row gap-8 border border-[#1796A5] border-2 rounded-md p-6">
+        <div class="w-full ml-5 md:w-1/2 md:flex-row md:justify-around md:flex-wrap lg:w-1/4" >
+            <img src="./Assets/images/free shipping.png" alt="truck image">
+            <div>
+                <p class="text-lg font-medium">Free Shipping</p>
+                <p class="text-md font-thick">For all Orders above 500 rupees</p>
+            </div>
+        </div>
+
+        <div class=" w-full ml-5  md:w-1/2 md:flex-row md:justify-around md:flex-wrap lg:w-1/4" >
+            <img src="./Assets/images/30 days return.png" alt="return image">
+            <div>
+                <p class="text-lg font-medium">30 Days Return</p>
+                <p class="text-md font-thick">Seamless return for 30 days</p>
+            </div>
+
+    </div>
+
+         <div class="w-full ml-5  md:w-1/2 md:flex-row md:justify-around md:flex-wrap lg:w-1/4" >
+            <img src="./Assets/images/secured payment.png" alt="wallet iamge">
+            <div>
+                <p class="text-lg font-medium">Secured Payment</p>
+                <p class="text-md font-thick">Your data is secured</p>
+            </div>
+
+    </div>
+
+       <div class="w-full ml-5 md:w-1/2 md:flex-row md:justify-around md:flex-wrap lg:w-1/4" >
+            <img src="./Assets/images/special gift.png" alt="gift iamge">
+            <div>
+                <p class="text-lg font-medium">Special Gifts</p>
+                <p class="text-md font-thick">Assured gifts for all orders</p>
+            </div>
+
+    </div>
+    </div>
+
+    <!--Product Cards-->
+    <div class="container mx-auto my-7">
+    <div class="my-5 flex justify-between md:ml-4" >
+        <h2 class="text-3xl font-medium">Latest Updates</h2>
+        <h2 class="text-3xl font-medium">View All</h2>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+<!-- Card 1 -->
+        <div class="rounded-lg shadow-md  p-2 md:ml-3">
+            <a href="alexa.html"><img src="./Assets/images/latest home image 1 - Copy.png"></a>
+        <div class="p-4"> 
+            <h3 class="font-bold text-lg">Playstation PSS Disc Drive</h3>
+            <p class="text-gray-900">Sony</p>
+            <div class="flex">
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+            </div>
+            <p class="inline font-medium"><del>&#8377;1500</del></p>
+            <p class="inline-block text-[#1796A5] font-medium">&#8377;1299</p>
+        </div>
+        </div>
+        
+        <!--Card 2-->
+        <div class="rounded-lg shadow-md  p-2 md:ml-3">
+            <a href="alexa.html"><img src="./Assets/images/latest home image 2 - Copy.png"></a>
+        <div class="p-2"> 
+            <h3 class="font-bold text-lg">DJI Mini 4 Pro Drone Fly</h3>
+            <p class="text-gray-900">DJI</p>
+            <div class="flex">
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+            </div>
+            <p class="inline font-medium"><del>&#8377;8000</del></p>
+            <p class="inline-block text-[#1796A5] font-medium">&#8377;7450</p>
+        </div>
+        </div>
+
+        <div class="rounded-lg shadow-sm  p-2 md:ml-3">
+            <a href="alexa.html"><img src="./Assets/images/latest home image 3.png"></a>
+        <div class="p-4"> 
+            <h3 class="font-bold text-lg">OnePlus Buds Pro Lite 3</h3>
+            <p class="text-gray-900">OnePlus</p>
+            <div class="flex">
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+            </div>
+            <p class="inline font-medium"><del>&#8377;750</del></p>
+            <p class="inline-block text-[#1796A5] font-medium">&#8377;685</p>
+        </div>
+        </div>
+
+        <div class="rounded-lg shadow-md  p-2 md:ml-3">
+            <a href="alexa.html"><img src="./Assets/images/latest home image 4.png"></a>
+        <div class="p-4"> 
+            <h3 class="font-bold text-lg">Playstation PSS Disc Drive</h3>
+            <p class="text-gray-900">Sony</p>
+            <div class="flex">
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+            </div>
+            <p class="inline font-medium"><del>&#8377;1500</del></p>
+            <p class="inline-block text-[#1796A5] font-medium">&#8377;1299</p>
+        </div>
+
+        </div>
+            
+        
+<!-- Repeat for more cards -->
+        </div>
+        </div>
+<!--Two poster images with shop now link-->
+        <div class="container mx-auto  flex flex-col lg:flex-row gap-0">
+            <div class="w-full mt-4 ml-3 lg:w-1/2 relative">
+                <img src="./Assets/images/poster home 1.png"/>
+                <div class="absolute top-10 left-7 text-white font-bold text-2xl">
+                    <p class="w-1/2">Latest Xiaomi Mobiles exclusive at our website</p>
+                    <p>From &#8377; 18,000</p>
+                    <a href="tabletsfilter.html" class="flex">Shop Now <span class="ml-2"><img src="./Assets/images/right arrow home.png"></span></a>
+                    
+                </div>
+            </div>
+
+             <div class="mt-4 w-full h-100 ml-3 lg:w-1/2 relative">
+                <img src="./Assets/images/poster home 2.png"/>
+                <div class="absolute top-10 left-7 text-white font-bold text-2xl">
+                    <p class="w-1/2">Latest Xiaomi Mobiles exclusive at our website</p>
+                    <p>From &#8377; 18,000</p>
+                    <a href="tabletsfilter.html" class="flex">Shop Now <span  class="ml-2"><img src="./Assets/images/right arrow home.png"></span></a>
+                    
+                </div>
+            </div>
+        </div>
+
+        <!--Xiaomi with 4 cards-->
+
+            <div class="container mx-auto my-7">
+    <div class="my-5 flex justify-between md:ml-4" >
+        <h2 class="text-3xl font-medium">Latest Updates</h2>
+        <h2 class="text-3xl font-medium">View All</h2>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+<!-- Card 1 -->
+        <div class="rounded-lg shadow-md  p-2 md:ml-3">
+            <a href="alexa.html"><img src="./Assets/images/best sellers home 1.png"></a>
+        <div class="p-4"> 
+            <h3 class="font-bold text-lg">Xiaomi Air Purifier 4 Compact</h3>
+            <p class="text-gray-900">Xiaomi</p>
+            <div class="flex">
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+            </div>
+            <p class="inline font-medium"><del>&#8377;2000</del></p>
+            <p class="inline-block text-[#1796A5] font-medium">&#8377;1800</p>
+        </div>
+        </div>
+        
+        <!--Card 2-->
+        <div class="rounded-lg shadow-md  p-2 md:ml-3">
+            <a href="alexa.html"><img src="./Assets/images/best sellers home 2.png"></a>
+        <div class="p-2"> 
+            <h3 class="font-bold text-lg">ARK Built-in Lightning Connector</h3>
+            <p class="text-gray-900">ARK</p>
+            <div class="flex">
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+            </div>
+            <p class="inline font-medium"><del>&#8377;8000</del></p>
+            <p class="inline-block text-[#1796A5] font-medium">&#8377;7450</p>
+        </div>
+        </div>
+
+        <div class="rounded-lg shadow-sm  p-2 md:ml-3">
+           <a href="alexa.html"> <img src="./Assets/images/best sellers home 3.png"></a>
+        <div class="p-4"> 
+            <h3 class="font-bold text-lg">JBL Party Box 110 - Small</h3>
+            <p class="text-gray-900">JBL</p>
+            <div class="flex">
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+            </div>
+            <p class="inline font-medium"><del>&#8377;750</del></p>
+            <p class="inline-block text-[#1796A5] font-medium">&#8377;685</p>
+        </div>
+        </div>
+
+        <div class="rounded-lg shadow-md  p-2 md:ml-3">
+            <a href="alexa.html"><img src="./Assets/images/best sellers home 4.png"></a>
+        <div class="p-4"> 
+            <h3 class="font-bold text-lg">Samsung Wireless Mouse</h3>
+            <p class="text-gray-900">Samsung</p>
+            <div class="flex">
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+                <img src="./Assets/images/review star icon.png"/>
+            </div>
+            <p class="inline font-medium"><del>&#8377;12,000</del></p>
+            <p class="inline-block text-[#1796A5] font-medium">&#8377;10,099</p>
+        </div>
+
+        </div>
+            
+        
+<!-- Repeat for more cards -->
+        </div>
+        </div>
+        
+
+        <!--Deal of the day section-->
+<div>
+    <h2 class="text-3xl font-medium container mx-auto mt-10">Deal of the Day!</h2>
+</div>
+        <div class="container mx-auto my-7 flex flex-col md:flex-row md:flex-wrap gap-10">
+            <div class="flex space-x-7 border border-[#1796A5] border-2 p-2 rounded-md">
+                <img src="./Assets/images/deal of the day 1 - Copy.png" alt="deal 1">
+                <div>
+                    <h3 class="font-medium text-xl">Instax Mini 12 Camera</h3>
+                    <p class="text-xl">Fujifilm</p>
+                    <p class="font-medium text-xl">&#8377; 4,450</p>
+                    <button class="bg-[#1796A5] text-white px-4 py-2 font-medium text-lg">ADD TO CART</button>
+                </div>
+
+            </div>
+
+             <div class="flex space-x-7 border border-[#1796A5] border-2 rounded-md p-2 ">
+                <img src="./Assets/images/deal of the day 2 - Copy.png" alt="deal 2">
+                <div>
+                    <h3 class="font-medium text-xl">Portable Projector</h3>
+                    <p class="text-xl">Anker</p>
+                    <p class="font-medium text-xl">&#8377; 5,400</p>
+                    <button class="bg-[#1796A5] text-white px-4 py-2 font-medium text-lg">ADD TO CART</button>
+                </div>
+
+            </div>
+
+              <div class="flex space-x-7 border border-[#1796A5] border-2 p-2 rounded-md">
+                <img src="./Assets/images/deal of the day 3.png" alt="deal 1">
+                <div>
+                    <h3 class="font-medium text-xl">Magsafe Powerbank</h3>
+                    <p class="text-xl">Green Lion</p>
+                    <p class="font-medium text-xl">&#8377; 1,120</p>
+                    <button class="bg-[#1796A5] text-white px-4 py-2 font-medium text-lg">ADD TO CART</button>
+                </div>
+
+            </div>
+        </div>
+
+        <!--Shop by category section-->
+        <div class="bg-blue-100 my-5">
+            <div class="container mx-auto my-5">
+                <div>
+                    <h2 class="text-3xl font-medium container mx-auto p-7">Shop by Category</h2>
+                </div>
+                <div class="flex flex-col ml-4 p-4 md:flex-row md:flex-wrap gap-10">
+                    <div>
+                        <img src="./Assets/images/shop home 1.png" alt="Apple ipad image"/>
+                        <h2 class="text-xl font-medium">Apple Ipad</h2>
+                        <p class="text-lg">12 Products</p>
+                    </div>
+                     <div>
+                        <img src="./Assets/images/shop home 2.png" alt="Earbuds image"/>
+                        <h2 class="text-xl font-medium">Earbuds</h2>
+                        <p class="text-lg">20 Products</p>
+                    </div>
+                     <div>
+                        <img src="./Assets/images/shop home 3.png" alt="Samrtwatch image"/>
+                        <h2 class="text-xl font-medium">Smart Watch</h2>
+                        <p class="text-lg">13 Products</p>
+                    </div>
+                     <div>
+                        <img src="./Assets/images/shop home 4.png" alt="Speaker image"/>
+                        <h2 class="text-xl font-medium">Speaker</h2>
+                        <p class="text-xl">27 Products</p>
+                    </div>
+                     <div>
+                        <img src="./Assets/images/shop home 5.png" alt="Joystick image"/>
+                        <h2 class="text-xl font-medium">Gaming</h2>
+                        <p class="text-xl">14 Products</p>
+                    </div>
+                     <div>
+                        <img src="./Assets/images/shop home 6.png" alt="Headphone image"/>
+                        <h2 class="text-xl font-medium">Headphones</h2>
+                        <p class="text-xl">32 Products</p>
+                    </div>
+                     <div>
+                        <img src="./Assets/images/shop home 7.png" alt="Mouse image"/>
+                        <h2 class="text-xl font-medium">Mouse</h2>
+                        <p class="text-xl">20 Products</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+<!--Last before section with three images and shop now button-->
+        <div class="container mx-auto flex flex-col  md:flex-row md:flex-wrap mt-16 mb-8">
+            <div class="relative mt-4 ml-2">
+                <img src="./Assets/images/ear buds poster home.png" alt="Earbuds image">
+                <div class="absolute top-3 left-4">
+                    <p class="text-white font-medium text-2xl">Buy Airpods Max Bluetooth</p>
+                    
+                </div>
+                <div class="absolute bottom-2 left-10">
+                      <a href="tabletsfilter.html" class="flex bg-white px-5 py-2 rounded-full font-medium">Shop Now <span  class="ml-2"><img src="./Assets/images/right arrow home.png"></span></a>
+                </div>
+                </div>
+                   <div class="relative mt-4 ml-2">
+                <img src="./Assets/images/mouse poster home.png" alt="Mouse image">
+                <div class="absolute top-3 left-4">
+                    <p class="text-white font-medium text-2xl">Get Wireless Matte Mouse</p>
+                    
+                </div>
+                <div class="absolute bottom-2 left-10">
+                    <a href="tabletsfilter.html" class="flex bg-white px-5 py-2 rounded-full font-medium">Shop Now <span  class="ml-2"><img src="./Assets/images/right arrow home.png"></span></a>
+                </div>
+            </div>
+            <div class="relative mt-4 ml-2">
+                <img src="./Assets/images/smart watch poster home.png" alt="Mouse image">
+                <div class="absolute top-3 left-4">
+                    <p class="text-white font-medium text-2xl">Buy Huami Smart Watch</p>
+                    
+                </div>
+                <div class="absolute bottom-2 left-10">
+                    <a href="tabletsfilter.html" class="flex bg-white px-5 py-2 rounded-full font-medium">Shop Now <span  class="ml-2"><img src="./Assets/images/right arrow home.png"></span></a>
+                </div>
+            </div>
+            </div>
+        </div>
+
+<footer class="bg-black text-white text-xl">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        <div class="my-9">
+    <ul class="leading-8 ml-10">
+        <li class="mb-3">DISCOVER</li>
+        <li><a href="#">Delivery Terms</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">How to Place Order</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+    </ul>
+
+        </div>
+
+             <div class="my-9">
+    <ul class="leading-8 ml-4">
+        <li class="mb-3">CONTINUE SHOPPING</li>
+        <li><a href="#">Small Gadgets</a></li>
+        <li><a href="#">Gaming</a></li>
+        <li><a href="#">Smart Watch</a></li>
+        <li><a href="#">Headphones</a></li>
+    </ul>
+
+        </div>
+
+              <div class="my-9">
+    <ul class="leading-8 ml-4">
+        <li class="mb-3">S.R.Tech</li>
+        <li><p class="w-1/2">No.5, South Fairlands, Yercaud Main Road, Salem, Tamilnadu</p></li>
+        <li><a href="#">+91 90000 90101</a></li>
+        <li><a href="#">+91 92102 54879</a></li>
+        <li><a href="#">info@srtech.com</a></li>
+    </ul>
+
+        </div>
+
+    </div>
+
+    <div class="container mx-auto text-center">
+        <hr>
+        <img class="my-1" src="./Assets/images/social icons footer.png" alt="social media icons" >
+        <p class="p-6">S.R.TECH &copy;2020. All Rights Reserved</p>
+    </div>
+
+
+</footer>
+
+</body>
+</html>
